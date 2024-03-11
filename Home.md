@@ -2,7 +2,7 @@ DESENVOLVIMENTO DE SISTEMAS II [Turma 03H] - 2024/1
 
 Enzo Ferroni - 10417100 - 10417100@mackenzista.com.br
 
-Leonardo Rodrigues - 10418105 - 10418105mackenzista.com.br
+Leonardo Rodrigues - 10418105 - 10418105@mackenzista.com.br
 
 Pedro Andrade - 10408394 - 10408394@mackeznista.com.br
 
