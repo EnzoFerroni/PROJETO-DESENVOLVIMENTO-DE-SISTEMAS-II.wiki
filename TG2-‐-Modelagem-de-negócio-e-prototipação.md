@@ -41,12 +41,20 @@ Nessa tela é apresentado os dados inseridos anteriormente na Tela de Depósito 
 ![Tela de Depósito P2](https://github.com/EnzoFerroni/PROJETO-DESENVOLVIMENTO-DE-SISTEMAS-II/assets/125482399/6ed5bee7-7dc2-46bc-96ea-4a79e4cee45d)
 
 ### Tela de Depósito P3
-Após confirmar os dados inseridos anteriormente para o depósito, o Terminal apresenta uma tela de instrução para o cliente colocar o envelope com os valores/documentos ou cheques no local indicado. Essa tela fica até o usuário completar a ação e depois de feita passa para a Tela Final.
+Após confirmar os dados inseridos anteriormente para o depósito, o Terminal apresenta uma tela de instrução para o cliente colocar o envelope com os valores/documentos ou cheques no local indicado. O Terminal ficará nessa tela até o usuário completar a ação necessária ou caso o Terminal fique inativo por mais de 5 minutos ele interrompe o fluxo e volta para a Tela Inicial.
 ![Tela de Depósito P3](https://github.com/EnzoFerroni/PROJETO-DESENVOLVIMENTO-DE-SISTEMAS-II/assets/125482399/f6cf3f7b-cd21-48bd-b9c8-42cb66ade96f)
 
 ### Tela de Transferência P1
-Ao clicar na opção "Transferência" na Tela Inicial da Conta o Terminal mostra duas opções: "Transferência entre contas do mesmo banco" e "Transferência para outro banco" o usuário seleciona uma dessas opções para continuar. O usuário também tem a opção de cancelar, que ao apertar o botão "cancelar" interrompe o fluxo do sistema voltando para a tela inicial.
+Ao clicar na opção "Transferência" na Tela Inicial da Conta o Terminal mostra duas opções: "Transferência entre contas do mesmo banco" e "Transferência para outro banco" o usuário seleciona uma dessas opções para continuar. O usuário também tem a opção de cancelar, que ao apertar o botão "cancelar" interrompe o fluxo do sistema voltando para a Tela Inicial.
 ![Tela de Transferência P1](https://github.com/EnzoFerroni/PROJETO-DESENVOLVIMENTO-DE-SISTEMAS-II/assets/125482399/2952c36e-7bec-463c-a798-d568f7b9b95e)
+
+### Tela de Tranferência P2 1
+Ao selecionar a opção "Transferência entre contas do mesmo banco" o Terminal mostra uma legenda falando dos tipos de conta e um formulário para preencher com Agência, Conta, Tipo de Conta e Valor. Para continuar basta preencher o formulário e clicar no botão "Confirmar". O usuário também tem a opção de cancelar, que ao apertar o botão "Cancelar" interrompe o fluxo do sistema voltando para a tela inicial.
+![Tela de Tranferência P2 1](https://github.com/EnzoFerroni/PROJETO-DESENVOLVIMENTO-DE-SISTEMAS-II/assets/125482399/e9c7ff70-67d1-4948-a79c-6d4e06cfa979)
+
+### Tela de Transferência P3 1
+Nessa tela é apresentado os dados inseridos anteriormente na "Tela de Tranferência P2 1" e assim o usuário verifica se os dados estão corretos e confirma clicando no botão "Confirmar" para continuar. O usuário também tem a opção de cancelar, que ao apertar o botão "Cancelar" interrompe o fluxo do sistema voltando para a tela inicial.
+![Tela de Transferência P3 1](https://github.com/EnzoFerroni/PROJETO-DESENVOLVIMENTO-DE-SISTEMAS-II/assets/125482399/06a932ae-3595-4e40-8c02-47422888897d)
 
 ![Tela Final](https://github.com/EnzoFerroni/PROJETO-DESENVOLVIMENTO-DE-SISTEMAS-II/assets/125482399/6f92b81d-973a-495a-8997-5e7def4dbb4a)
 
@@ -54,6 +62,3 @@ Ao clicar na opção "Transferência" na Tela Inicial da Conta o Terminal mostra
 
 ![Tela de Tranferência P2 2](https://github.com/EnzoFerroni/PROJETO-DESENVOLVIMENTO-DE-SISTEMAS-II/assets/125482399/a7267c96-f799-4390-a637-a3729a171e3e)
 
-![Tela de Transferência P3 1](https://github.com/EnzoFerroni/PROJETO-DESENVOLVIMENTO-DE-SISTEMAS-II/assets/125482399/06a932ae-3595-4e40-8c02-47422888897d)
-
-![Tela de Tranferência P2 1](https://github.com/EnzoFerroni/PROJETO-DESENVOLVIMENTO-DE-SISTEMAS-II/assets/125482399/e9c7ff70-67d1-4948-a79c-6d4e06cfa979)
