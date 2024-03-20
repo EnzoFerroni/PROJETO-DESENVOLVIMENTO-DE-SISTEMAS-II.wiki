@@ -2,7 +2,7 @@
 
 ## Modelagem de domínio do projeto:
 
-![ModelagemDominioProjeto](https://github.com/EnzoFerroni/PROJETO-DESENVOLVIMENTO-DE-SISTEMAS-II/assets/125482399/9af65e3e-8e48-46fc-943b-7e3f205ff88a)
+![ModelagemDominioProjeto](https://github.com/EnzoFerroni/PROJETO-DESENVOLVIMENTO-DE-SISTEMAS-II/assets/125482399/69a17546-bc4b-47db-897b-9eb2a16c9e81)
 
 ## Descrição de como a modelagem foi realizada:
 
