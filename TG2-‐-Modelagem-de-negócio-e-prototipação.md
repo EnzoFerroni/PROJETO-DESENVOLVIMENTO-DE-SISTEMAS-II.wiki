@@ -33,7 +33,7 @@ Ao clicar em qualquer opção de saque rápido ou ao confirmar o valor desejado 
 ![Tela de Extrato](https://github.com/EnzoFerroni/PROJETO-DESENVOLVIMENTO-DE-SISTEMAS-II/assets/125482399/d84e9aef-673b-4fc3-bfdb-3a8b8f85dc34)
 
 ### Tela de Depósito P1
-Ao clicar na opção "Depósito" na "Tela Inicial da Conta" o "Terminal" apresenta uma tela onde tem uma rápida legenda sobre tipo de contas e um formulário que precisa ser preenchido com dados, sendo eles: Agência, Conta, DV, Tipo de Conta, Valor Total em Dinheiro e Telefone para contato com DDD, após todos os campos sendo preenchidos basta clicar no botão "Confirmar" para continuar. O usuário também tem a opção de cancelar, que ao apertar o botão "Cancelar" interrompe o fluxo do sistema voltando para a tela inicial.
+Ao clicar na opção "Depósito" na "Tela Inicial da Conta" o "Terminal" apresenta uma tela onde tem uma rápida legenda sobre tipo de contas e um formulário que precisa ser preenchido com dados, sendo eles: Agência, Conta, DV, Tipo de Conta, Valor Total em Dinheiro e Telefone para contato com DDD, após todos os campos serem preenchidos basta clicar no botão "Confirmar" para continuar. O usuário também tem a opção de cancelar, que ao apertar o botão "Cancelar" interrompe o fluxo do sistema voltando para a tela inicial.
 ![Tela de Depósito P1](https://github.com/EnzoFerroni/PROJETO-DESENVOLVIMENTO-DE-SISTEMAS-II/assets/125482399/d15ead1d-0e94-400d-a6e3-a27c77fb7441)
 
 ### Tela de Depósito P2
