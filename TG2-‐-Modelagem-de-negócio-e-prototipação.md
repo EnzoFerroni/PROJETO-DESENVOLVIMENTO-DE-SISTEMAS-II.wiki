@@ -6,7 +6,7 @@
 
 ## Descrição de como a modelagem foi realizada:
 
-[texto aqui]
+A modelagem das classes de domínio foram estabelecidas a partir da análise dos modelos de caso de uso e suas descrições resumidas, geradas durante a etapa do TG1.
 
 # Prototipação
 
