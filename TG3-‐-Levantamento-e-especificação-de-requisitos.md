@@ -3,7 +3,7 @@
 ### Histórico de Revisões
 |Versão|Data|Descrição|Autor|
 |:-|:-|:-|:-|
-|Minuta da concepção|26/03/2024|Primeira minuta. A ser refinada, principalmente durante a elaboração.|Enzo|
+|Minuta da concepção|26/03/2024|Primeira minuta. A ser refinada, principalmente durante a elaboração.|Pedro|
 
 ### Introdução
 
