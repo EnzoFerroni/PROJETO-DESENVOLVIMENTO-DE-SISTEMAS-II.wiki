@@ -2,7 +2,7 @@
 ![Diagrama de Sequência](https://github.com/EnzoFerroni/PROJETO-DESENVOLVIMENTO-DE-SISTEMAS-II/assets/125482399/f3aff659-6a75-4947-bf09-2e70ab9d185b)
 
 ### 1. Criador
-O objeto Conta é responsável pela criação do objeto Saque, que representa a transação de saque em si. Essa decisão promove a coesão, pois encapsula a lógica de criação de saques dentro da classe que gerencia as informações da conta.
+O objeto ctlSaque é responsável pela criação do objeto Saque, que representa a transação de saque em si. Essa decisão promove a coesão, pois encapsula a lógica de criação de saques dentro da classe que gerencia as informações da conta.
 
 ### 2. Especialista na Informação
 O objeto Conta é responsável por operações que envolvem informações sobre o saldo e disponibilidade de cédulas, como verificaSaldo, verificaCedulas e atualizaSaldo. Essa escolha se justifica por ser a classe que possui conhecimento profundo sobre o estado da conta do cliente e as transações realizadas.
