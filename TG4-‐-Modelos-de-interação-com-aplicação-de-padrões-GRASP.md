@@ -5,7 +5,7 @@
 O objeto ctlSaque é responsável pela criação do objeto Saque, que representa a transação de saque em si. Essa decisão promove a coesão, pois encapsula a lógica de criação de saques dentro da classe que gerencia as informações da conta.
 
 ### 2. Especialista na Informação
-O objeto Conta é responsável por operações que envolvem informações sobre o saldo e disponibilidade de cédulas, como verificaSaldo, verificaCedulas e atualizaSaldo. Essa escolha se justifica por ser a classe que possui conhecimento profundo sobre o estado da conta do cliente e as transações realizadas.
+O objeto Conta é responsável por operações que envolvem informações sobre o saldo, como verificaSaldo e atualizaSaldo, enquanto o objeto CaixaForte é responsável pela disponibilidade de cédulas, como verificaCedulas e atualizaCedulas. Essa escolha se justifica por ser a classe que possui conhecimento profundo sobre o estado da conta do cliente e as transações realizadas.
 
 ### 3. Acoplamento Baixo
 A comunicação entre os objetos é minimizada, com cada um se concentrando em suas responsabilidades específicas. Por exemplo, o objeto Conta não se preocupa com a interface gráfica do caixa eletrônico, delegando essa tarefa ao objeto TelaATM.
