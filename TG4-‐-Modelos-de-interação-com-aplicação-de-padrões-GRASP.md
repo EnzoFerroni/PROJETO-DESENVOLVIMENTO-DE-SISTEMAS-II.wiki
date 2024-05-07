@@ -28,4 +28,5 @@ O uso de mensagens indiretas, como a invocação do método salvarTransacao() em
 ### 9. Variações Protegidas
 O padrão Variações Protegidas não é explicitamente utilizado no diagrama, mas pode ser implementado para estender a funcionalidade de classes existentes sem modificar seu código original.
 As variações protegidas promovem flexibilidade e reutilização de código, permitindo a adaptação de classes existentes sem afetar seu design original.
+
 Exemplo: Uma classe Conta com um método sacar que pode ser especializado por subclasses (ContaCorrente e ContaPoupança) para implementar regras específicas de saque.
