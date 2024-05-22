@@ -46,8 +46,8 @@ A Impressora imprime o recibo da transação, contendo informações como data, 
 A Impressora libera o recibo impresso para o usuário.
 
 ### 7. Firewall - ATM:
-O Firewall protege o sistema ATM contra acessos não autorizados e ataques cibernéticos.
-Toda a comunicação entre a ATM e a rede externa passa pelo Firewall.
+O Firewall protege o sistema ATM contra acessos não autorizados.
+Toda a comunicação com a rede externa passa pelo Firewall.
 O Firewall filtra o tráfego de dados, permitindo apenas as conexões legítimas e bloqueando acessos suspeitos ou maliciosos.
 O Firewall monitora constantemente a atividade da rede e protege o sistema contra intrusões e ataques cibernéticos.
 
@@ -58,15 +58,7 @@ O Gerenciador de Contas recupera as informações da conta do banco de dados e a
 A ATM utiliza as informações da conta para apresentar ao usuário na Interface ATM, realizar transações como saques, depósitos e transferências, e atualizar o saldo da conta.
 A ATM envia as informações atualizadas da conta para o Gerenciador de Contas, que as armazena no banco de dados.
 
-### 9. Autenticador - ATM:
-O Autenticador valida a identidade do cliente e autoriza as transações.
-A ATM envia os dados de autenticação do cliente para o Autenticador, como número do cartão, senha e impressão digital.
-O Autenticador verifica a autenticidade dos dados de acordo com as informações armazenadas no banco de dados.
-Se os dados forem válidos, o Autenticador envia um sinal de autorização para a ATM.
-Se os dados forem inválidos, o Autenticador envia um sinal de erro para a ATM, que notifica o usuário sobre a falha na autenticação.
-A ATM utiliza a resposta do Autenticador para permitir ou negar o acesso do cliente à sua conta e realizar transações.
-
-### 10. SGBD - Autenticador e GerenciadorContas:
+### 9. SGBD - Autenticador e GerenciadorContas:
 O SGBD (Sistema Gerenciador de Banco de Dados) armazena os dados do sistema, como informações de contas, transações e clientes.
 O Autenticador e o Gerenciador de Contas acessam o SGBD para recuperar ou armazenar informações relevantes para suas funções.
 O Autenticador consulta o SGBD para verificar a senha do cliente e validar sua identidade.
